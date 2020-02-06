@@ -1,5 +1,3 @@
-# Welcome to the Azure Stack HCI Jumpstart Lab Guide!
-
 These instructions will help you test using Windows Admin Center to deploy Azure Stack HCI
 
 ## Install the Extension
