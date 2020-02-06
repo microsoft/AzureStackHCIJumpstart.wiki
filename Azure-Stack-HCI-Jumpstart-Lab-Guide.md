@@ -2,11 +2,9 @@
 
 These instructions will help you test using Windows Admin Center to deploy Azure Stack HCI
 
-# Welcome to the Azure Stack HCI Deployment Lab!
-
 ## Install the Extension
 
-This lab uses the **Cluster Creation** extension in Windows Admin Center to deploy Azure Stack HCI.
+This lab uses the **Cluster Creation** extension in Windows Admin Center to deploy Azure Stack HCI. To do this, open Windows Admin Center on the W10WAC system
 
 - Open W10WAC and login
 - On the desktop, double click on the **Windows Admin Center** icon
